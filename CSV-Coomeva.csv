@@ -1,0 +1,18 @@
+ID_Factura,Total_Transferido,Fecha,Detalle
+F-1009,1646155,2026-05-25,Glosa por tarifas no pactadas
+F-1016,1263973,2026-05-25,Glosa por tarifas no pactadas
+F-1018,1339642,2026-05-25,Glosa por tarifas no pactadas
+F-1024,2181000,2026-05-25,Ajuste a favor clínica
+F-1040,2704000,2026-05-25,Pago regular
+F-1047,3098000,2026-05-25,Pago regular
+F-1051,648000,2026-05-25,Pago regular
+F-1053,1957000,2026-05-25,Pago regular
+F-1057,402000,2026-05-25,Pago regular
+F-1067,607000,2026-05-25,Pago regular
+F-1072,2600000,2026-05-25,Pago regular
+F-1074,213000,2026-05-25,Pago regular
+F-1076,206000,2026-05-25,Pago regular
+F-1081,2743000,2026-05-25,Pago regular
+F-1090,1872000,2026-05-25,Pago regular
+F-99991,500000,2026-05-25,Factura no encontrada
+F-99992,120000,2026-05-25,Error de digitacion del ERP

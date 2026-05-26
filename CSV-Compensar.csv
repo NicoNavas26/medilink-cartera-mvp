@@ -1,0 +1,18 @@
+Factura,Monto,Fecha_Abono,Motivo
+F-1013,2434384,2026-05-25,Glosa por tarifas no pactadas
+F-1020,3011455,2026-05-25,Glosa por tarifas no pactadas
+F-1021,1853750,2026-05-25,Glosa por tarifas no pactadas
+F-1027,1440000,2026-05-25,Ajuste a favor clínica
+F-1030,1858000,2026-05-25,Pago regular
+F-1035,1584000,2026-05-25,Pago regular
+F-1038,1513000,2026-05-25,Pago regular
+F-1043,811000,2026-05-25,Pago regular
+F-1045,1624000,2026-05-25,Pago regular
+F-1063,2747000,2026-05-25,Pago regular
+F-1085,2680000,2026-05-25,Pago regular
+F-1092,2753000,2026-05-25,Pago regular
+F-1094,1547000,2026-05-25,Pago regular
+F-1098,801000,2026-05-25,Pago regular
+F-1099,492000,2026-05-25,Pago regular
+F-99991,500000,2026-05-25,Factura no encontrada
+F-99992,120000,2026-05-25,Error de digitacion del ERP

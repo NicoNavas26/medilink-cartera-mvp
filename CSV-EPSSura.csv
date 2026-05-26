@@ -1,0 +1,18 @@
+factura_id,valor_abonado,fecha_transaccion,notas
+F-1011,2642834,2026-05-25,Glosa por tarifas no pactadas
+F-1028,1181525,2026-05-25,Glosa por tarifas no pactadas
+F-1044,2790078,2026-05-25,Glosa por tarifas no pactadas
+F-1055,742000,2026-05-25,Ajuste a favor clínica
+F-1064,1961000,2026-05-25,Pago regular
+F-1077,932000,2026-05-25,Pago regular
+F-1088,3061000,2026-05-25,Pago regular
+F-1105,1856000,2026-05-25,Pago regular
+F-1111,623000,2026-05-25,Pago regular
+F-1113,2974000,2026-05-25,Pago regular
+F-1125,2947000,2026-05-25,Pago regular
+F-1142,734000,2026-05-25,Pago regular
+F-1143,1612000,2026-05-25,Pago regular
+F-1145,1753000,2026-05-25,Pago regular
+F-1146,243000,2026-05-25,Pago regular
+F-99991,500000,2026-05-25,Factura no encontrada
+F-99992,120000,2026-05-25,Error de digitacion del ERP
